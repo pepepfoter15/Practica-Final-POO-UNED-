@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=MotoPeque\u00F1a
+comment0.text=\r\n\ Clase\ que\ representa\ una\ moto\ de\ peque\u00F1a\ cilindrada\ del\ sistema\ de\ movilidad.\r\n\ \r\n\ Hereda\ de\ {@code\ Moto}\ y\ tiene\ un\ consumo\ de\ bater\u00EDa\ de\ 0.4%\ por\ minuto.\r\n\ Este\ tipo\ de\ moto\ es\ m\u00E1s\ econ\u00F3mica\ para\ alquilar,\ pero\ se\ agota\ m\u00E1s\ r\u00E1pidamente.\r\n\ \r\n\ Implementa\ autom\u00E1ticamente\ las\ interfaces\ {@code\ Localizable},\r\n\ {@code\ Reservable}\ y\ {@code\ Mantenible}\ a\ trav\u00E9s\ de\ la\ clase\ {@code\ Vehiculo}.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=id\ bateria\ localizacion
+comment1.target=MotoPeque\u00F1a(java.lang.String,\ double,\ Coordenada)
+comment1.text=\r\n\ Crea\ una\ nueva\ moto\ peque\u00F1a.\r\n\ \r\n\ @param\ id\ Identificador\ \u00FAnico\ del\ veh\u00EDculo.\r\n\ @param\ bateria\ Porcentaje\ de\ bater\u00EDa\ inicial.\r\n\ @param\ localizacion\ Coordenada\ inicial\ donde\ se\ encuentra\ la\ moto.\r\n
+comment2.params=
+comment2.target=double\ getConsumo()
+comment2.text=Devuelve\ el\ consumo\ energ\u00E9tico\ por\ minuto\ de\ uso.
+comment3.params=
+comment3.target=java.lang.String\ toString()
+comment3.text=\r\n\ Devuelve\ una\ representaci\u00F3n\ textual\ de\ la\ moto\ peque\u00F1a,\r\n\ incluyendo\ su\ consumo\ de\ bater\u00EDa.\r\n
+numComments=4

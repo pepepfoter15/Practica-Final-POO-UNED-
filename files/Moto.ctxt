@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Moto
+comment0.text=\r\n\ Clase\ abstracta\ que\ representa\ una\ moto\ el\u00E9ctrica\ del\ sistema.\r\n\ \r\n\ Hereda\ de\ {@code\ Vehiculo}\ y\ a\u00F1ade\ un\ atributo\ espec\u00EDfico\ para\ distinguir\r\n\ entre\ motos\ de\ gran\ cilindrada\ (moto\ grande)\ y\ de\ baja\ cilindrada\ (moto\ peque\u00F1a).\r\n\ \r\n\ Las\ motos\ no\ est\u00E1n\ asociadas\ a\ una\ base.\ Pueden\ iniciar\ y\ finalizar\ los\ viajes\r\n\ en\ cualquier\ punto\ del\ mapa,\ siempre\ que\ est\u00E9\ dentro\ de\ los\ l\u00EDmites\ de\ la\ ciudad.\r\n\ \r\n\ Implementa\ Localizable,\ Mantenible\ y\ Reservable\ por\ herencia\ de\ Vehiculo.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=id\ bateria\ localizacion\ esGrande
+comment1.target=Moto(java.lang.String,\ double,\ Coordenada,\ boolean)
+comment1.text=\r\n\ Crea\ una\ nueva\ moto\ el\u00E9ctrica.\r\n\ \r\n\ @param\ id\ Identificador\ \u00FAnico\ de\ la\ moto.\r\n\ @param\ bateria\ Porcentaje\ de\ bater\u00EDa\ inicial.\r\n\ @param\ localizacion\ Ubicaci\u00F3n\ inicial\ de\ la\ moto.\r\n\ @param\ esGrande\ true\ si\ es\ una\ moto\ grande,\ false\ si\ es\ peque\u00F1a.\r\n
+comment2.params=
+comment2.target=boolean\ isGrande()
+comment2.text=Indica\ si\ la\ moto\ es\ de\ gran\ cilindrada.
+comment3.params=esGrande
+comment3.target=void\ setGrande(boolean)
+comment3.text=Permite\ cambiar\ el\ tipo\ de\ la\ moto\ (grande\ o\ peque\u00F1a).
+comment4.params=
+comment4.target=java.lang.String\ toString()
+comment4.text=\r\n\ Devuelve\ una\ representaci\u00F3n\ textual\ de\ la\ moto,\r\n\ indicando\ si\ es\ grande\ o\ peque\u00F1a.\r\n
+numComments=5

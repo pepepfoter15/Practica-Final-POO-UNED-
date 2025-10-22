@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Localizable
+comment0.text=\r\n\ Interface\ que\ representa\ la\ capacidad\ de\ un\ objeto\ para\ ser\ ubicado\ en\ el\ mapa\ de\ la\ ciudad.\r\n\ \r\n\ Esta\ interfaz\ debe\ ser\ implementada\ por\ cualquier\ entidad\ que\ tenga\ una\ localizaci\u00F3n\ f\u00EDsica,\r\n\ como\ veh\u00EDculos\ o\ bases,\ permitiendo\ acceder\ a\ su\ coordenada\ y\ modificarla\ si\ es\ necesario.\r\n\ \r\n\ Es\ \u00FAtil\ para\ calcular\ distancias\ o\ mostrar\ elementos\ en\ una\ interfaz\ gr\u00E1fica\ basada\ en\ el\ plano\ urbano.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=
+comment1.target=Coordenada\ getLocalizacionActual()
+comment1.text=\r\n\ Devuelve\ la\ coordenada\ actual\ del\ objeto.\r\n\ @return\ la\ localizaci\u00F3n\ actual\ en\ el\ plano.\r\n
+comment2.params=coordenada
+comment2.target=void\ setLocalizacionActual(Coordenada)
+comment2.text=\r\n\ Establece\ una\ nueva\ coordenada\ como\ posici\u00F3n\ actual\ del\ objeto.\r\n\ @param\ coordenada\ nueva\ ubicaci\u00F3n.\r\n
+numComments=3

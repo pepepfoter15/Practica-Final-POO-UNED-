@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Reservable
+comment0.text=\r\n\ Interface\ que\ indica\ que\ un\ objeto\ puede\ ser\ reservado\ por\ un\ usuario\ del\ sistema.\r\n\ \r\n\ Se\ aplica\ a\ entidades\ que\ deben\ quedar\ bloqueadas\ temporalmente\ para\ un\ \u00FAnico\ usuario,\r\n\ como\ los\ veh\u00EDculos\ en\ el\ caso\ de\ los\ usuarios\ premium,\ durante\ un\ tiempo\ determinado.\r\n\ \r\n\ Esta\ interfaz\ ayuda\ a\ unificar\ el\ tratamiento\ de\ reservas,\ incluyendo\ l\u00F3gica\ temporal\r\n\ y\ asociaci\u00F3n\ con\ el\ usuario\ que\ la\ realiza.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=reservado
+comment1.target=void\ setReservado(boolean)
+comment1.text=\r\n\ Establece\ el\ estado\ de\ reserva\ del\ objeto.\r\n\ @param\ reservado\ true\ si\ est\u00E1\ reservado,\ false\ si\ no.\r\n
+comment2.params=
+comment2.target=boolean\ isReservado()
+comment2.text=\r\n\ Comprueba\ si\ el\ objeto\ est\u00E1\ actualmente\ reservado.\r\n\ @return\ true\ si\ est\u00E1\ reservado,\ false\ si\ no.\r\n
+comment3.params=usuario
+comment3.target=void\ setUsuarioReserva(Usuario)
+comment3.text=\r\n\ Asigna\ el\ usuario\ que\ ha\ reservado\ el\ objeto.\r\n\ @param\ usuario\ que\ realiza\ la\ reserva.\r\n
+comment4.params=
+comment4.target=Usuario\ getUsuarioReserva()
+comment4.text=\r\n\ Devuelve\ el\ usuario\ que\ ha\ reservado\ el\ objeto.\r\n\ @return\ usuario\ con\ reserva\ activa,\ o\ null.\r\n
+comment5.params=horaReserva
+comment5.target=void\ setHoraReserva(java.time.LocalDateTime)
+comment5.text=\r\n\ Establece\ la\ hora\ en\ que\ se\ realiz\u00F3\ la\ reserva.\r\n\ @param\ horaReserva\ marca\ temporal.\r\n
+comment6.params=
+comment6.target=java.time.LocalDateTime\ getHoraReserva()
+comment6.text=\r\n\ Devuelve\ la\ hora\ en\ la\ que\ se\ realiz\u00F3\ la\ reserva.\r\n\ @return\ hora\ de\ la\ reserva.\r\n
+numComments=7

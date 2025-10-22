@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Mantenible
+comment0.text=\r\n\ Interface\ para\ objetos\ que\ pueden\ estar\ averiados\ o\ en\ estado\ de\ mantenimiento.\r\n\ \r\n\ Permite\ establecer\ y\ consultar\ el\ estado\ de\ aver\u00EDa\ o\ funcionamiento\ de\ entidades\r\n\ como\ veh\u00EDculos\ y\ bases,\ facilitando\ su\ control\ y\ gesti\u00F3n\ desde\ vistas\ o\ controladores.\r\n\ \r\n\ Se\ puede\ usar\ para\ filtrar\ elementos\ operativos\ o\ detectar\ elementos\ problem\u00E1ticos.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=
+comment1.target=boolean\ isAveriado()
+comment1.text=\r\n\ Indica\ si\ el\ objeto\ est\u00E1\ averiado.\r\n\ @return\ true\ si\ est\u00E1\ averiado,\ false\ si\ est\u00E1\ operativo.\r\n
+comment2.params=averiado
+comment2.target=void\ setAveriado(boolean)
+comment2.text=\r\n\ Establece\ el\ estado\ de\ aver\u00EDa\ del\ objeto.\r\n\ @param\ averiado\ true\ para\ marcar\ como\ averiado,\ false\ para\ operativo.\r\n
+numComments=3

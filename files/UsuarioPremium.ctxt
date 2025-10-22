@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=UsuarioPremium
+comment0.text=\r\n\ Clase\ que\ representa\ a\ un\ usuario\ premium\ del\ sistema\ de\ movilidad.\r\n\ \r\n\ Hereda\ de\ {@code\ Usuario}\ e\ incorpora\ la\ posibilidad\ de\ reservar\ veh\u00EDculos\r\n\ durante\ un\ per\u00EDodo\ de\ hasta\ 20\ minutos,\ adem\u00E1s\ de\ aplicar\ descuentos\ especiales.\r\n\ \r\n\ Este\ tipo\ de\ usuario\ tambi\u00E9n\ puede\ usar\ veh\u00EDculos\ con\ bater\u00EDa\ inferior\ al\ 20%.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=nombre\ dni\ correo\ telefono\ saldo
+comment1.target=UsuarioPremium(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ double)
+comment1.text=\r\n\ Crea\ un\ nuevo\ usuario\ premium\ con\ sus\ datos\ personales\ y\ saldo\ inicial.\r\n\ \r\n\ @param\ nombre\ Nombre\ del\ usuario.\r\n\ @param\ dni\ DNI\ del\ usuario.\r\n\ @param\ correo\ Correo\ electr\u00F3nico.\r\n\ @param\ telefono\ N\u00FAmero\ de\ tel\u00E9fono.\r\n\ @param\ saldo\ Saldo\ inicial.\r\n
+comment2.params=
+comment2.target=Vehiculo\ getVehiculoReservado()
+comment2.text=Devuelve\ el\ veh\u00EDculo\ actualmente\ reservado\ por\ el\ usuario.
+comment3.params=vehiculo
+comment3.target=void\ setVehiculoReservado(Vehiculo)
+comment3.text=\r\n\ Asigna\ un\ veh\u00EDculo\ como\ reservado\ por\ el\ usuario.\r\n\ Tambi\u00E9n\ establece\ la\ hora\ de\ reserva\ actual.\r\n
+comment4.params=
+comment4.target=void\ cancelarReserva()
+comment4.text=Cancela\ cualquier\ reserva\ activa.
+comment5.params=
+comment5.target=java.time.LocalDateTime\ getHoraReserva()
+comment5.text=Devuelve\ la\ hora\ en\ que\ se\ realiz\u00F3\ la\ reserva.
+comment6.params=
+comment6.target=boolean\ tieneReservaActiva()
+comment6.text=\r\n\ Indica\ si\ la\ reserva\ sigue\ activa\ (menos\ de\ 20\ minutos\ desde\ su\ creaci\u00F3n).\r\n\ \r\n\ @return\ true\ si\ la\ reserva\ no\ ha\ expirado,\ false\ si\ ha\ caducado.\r\n
+comment7.params=
+comment7.target=java.lang.String\ toString()
+comment7.text=\r\n\ Muestra\ la\ informaci\u00F3n\ del\ usuario\ premium\ y\ su\ reserva\ actual\ si\ existe.\r\n
+numComments=8

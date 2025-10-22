@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=MotoGrande
+comment0.text=\r\n\ Clase\ que\ representa\ una\ moto\ de\ gran\ cilindrada\ del\ sistema\ de\ movilidad.\r\n\ \r\n\ Hereda\ de\ {@code\ Moto}\ y\ tiene\ un\ consumo\ de\ bater\u00EDa\ de\ 0.25%\ por\ minuto.\r\n\ Este\ tipo\ de\ moto\ tiene\ m\u00E1s\ autonom\u00EDa,\ pero\ es\ m\u00E1s\ costosa\ de\ alquilar.\r\n\ \r\n\ Implementa\ autom\u00E1ticamente\ las\ interfaces\ {@code\ Localizable},\r\n\ {@code\ Reservable}\ y\ {@code\ Mantenible}\ gracias\ a\ la\ herencia\ de\ {@code\ Vehiculo}.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=id\ bateria\ localizacion
+comment1.target=MotoGrande(java.lang.String,\ double,\ Coordenada)
+comment1.text=\r\n\ Crea\ una\ nueva\ moto\ grande.\r\n\ \r\n\ @param\ id\ Identificador\ \u00FAnico\ del\ veh\u00EDculo.\r\n\ @param\ bateria\ Porcentaje\ de\ bater\u00EDa\ inicial.\r\n\ @param\ localizacion\ Coordenada\ inicial\ donde\ se\ encuentra\ la\ moto.\r\n
+comment2.params=
+comment2.target=double\ getConsumo()
+comment2.text=Devuelve\ el\ consumo\ energ\u00E9tico\ por\ minuto\ de\ uso.
+comment3.params=
+comment3.target=java.lang.String\ toString()
+comment3.text=\r\n\ Devuelve\ una\ representaci\u00F3n\ textual\ de\ la\ moto\ grande,\r\n\ incluyendo\ su\ consumo\ de\ bater\u00EDa.\r\n
+numComments=4

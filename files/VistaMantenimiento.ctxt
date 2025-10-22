@@ -1,0 +1,24 @@
+#BlueJ class context
+comment0.target=VistaMantenimiento
+comment0.text=\r\n\ Vista\ textual\ para\ el\ perfil\ de\ un\ encargado\ de\ mantenimiento\ del\ sistema.\r\n\ \r\n\ Esta\ clase\ permite\ a\ los\ usuarios\ con\ rol\ de\ mantenimiento\ gestionar\ veh\u00EDculos\ asignados,\r\n\ incluyendo\:\r\n\ -\ Visualizaci\u00F3n\ de\ los\ veh\u00EDculos\ asignados\ para\ revisi\u00F3n\ o\ recarga.\r\n\ -\ Recogida\ de\ un\ veh\u00EDculo\ con\ problemas\ y\ traslado\ al\ taller.\r\n\ -\ Definici\u00F3n\ de\ un\ periodo\ estimado\ de\ inactividad\ para\ marcar\ como\ averiado.\r\n\ -\ Devoluci\u00F3n\ de\ veh\u00EDculos\ ya\ operativos\ a\ coordenadas\ o\ a\ una\ base\ disponible.\r\n\ \r\n\ Se\ accede\ a\ trav\u00E9s\ de\ un\ men\u00FA\ interactivo\ por\ consola\ y\ opera\ directamente\ sobre\ la\ instancia\r\n\ del\ trabajador\ {@code\ Mantenimiento}.\ Usa\ mapas\ auxiliares\ para\ registrar\ inactividad\ estimada.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=empleado
+comment1.target=VistaMantenimiento(Mantenimiento)
+comment2.params=
+comment2.target=void\ mostrarMenu()
+comment2.text=\r\n\ Muestra\ el\ men\u00FA\ principal\ del\ empleado\ de\ mantenimiento.\r\n\ Cada\ opci\u00F3n\ se\ redirige\ a\ un\ m\u00E9todo\ independiente.\r\n
+comment3.params=
+comment3.target=void\ mostrarVehiculosAsignados()
+comment3.text=Le\ permite\ al\ empleado\ de\ mantenimiento\ ver\ los\ veh\u00EDculos\ que\ tiene\ asignados.
+comment4.params=
+comment4.target=void\ recogerVehiculo()
+comment4.text=Esta\ funci\u00F3n\ permite\ al\ empleado\ de\ mantenimiento\ recoger\ un\ vehiculo\ y\ mandarlo\ al\ taller\ comentandole\ el\ motivo\ de\ la\ baja.
+comment5.params=
+comment5.target=void\ definirInactividadVehiculo()
+comment5.text=Esta\ funci\u00F3n\ permite\ al\ empleado\ de\ mantenimiento\ definir\ los\ d\u00EDas\ inactividad\ que\ tienen\ los\ veh\u00EDculos.
+comment6.params=
+comment6.target=void\ devolverVehiculo()
+comment6.text=Esta\ funci\u00F3n\ permite\ al\ empleado\ de\ mantenimiento\ devolver\ el\ veh\u00EDculo\ a\ una\ base\ o\ coordenada\ concreta\ correctamente\ operativo.
+comment7.params=id
+comment7.target=Vehiculo\ buscarVehiculoAsignado(java.lang.String)
+comment7.text=Perimite\ buscar\ la\ base\ por\ su\ nombre.
+numComments=8

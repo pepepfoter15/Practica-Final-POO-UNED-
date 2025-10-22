@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Reparacion
+comment0.text=\r\n\ Clase\ que\ representa\ una\ reparaci\u00F3n\ realizada\ por\ un\ mec\u00E1nico\r\n\ sobre\ un\ veh\u00EDculo\ o\ una\ base\ del\ sistema.\r\n\ \r\n\ Guarda\ informaci\u00F3n\ sobre\ el\ elemento\ reparado,\ el\ t\u00E9cnico\ que\r\n\ la\ realiza,\ el\ coste\ de\ la\ intervenci\u00F3n\ y\ la\ fecha\ exacta.\r\n\ \r\n\ Esta\ clase\ se\ utiliza\ para\ registrar\ el\ historial\ de\ reparaciones\r\n\ y\ generar\ estad\u00EDsticas\ por\ parte\ del\ administrador.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=elemento\ mecanico\ coste\ fecha
+comment1.target=Reparacion(java.lang.Object,\ Mecanico,\ double,\ java.time.LocalDateTime)
+comment1.text=\r\n\ Crea\ una\ nueva\ reparaci\u00F3n\ con\ todos\ los\ datos\ necesarios.\r\n\ \r\n\ @param\ elemento\ Elemento\ reparado\ (veh\u00EDculo\ o\ base).\r\n\ @param\ mecanico\ Mec\u00E1nico\ responsable\ de\ la\ intervenci\u00F3n.\r\n\ @param\ coste\ Coste\ total\ de\ la\ reparaci\u00F3n\ en\ euros.\r\n\ @param\ fecha\ Fecha\ y\ hora\ en\ la\ que\ se\ realiza\ la\ reparaci\u00F3n.\r\n
+comment2.params=
+comment2.target=java.lang.Object\ getElemento()
+comment2.text=Nos\ permite\ obtener\ el\ elemento\ reparado\ (veh\u00EDculo\ o\ base).
+comment3.params=
+comment3.target=Mecanico\ getMecanico()
+comment3.text=Nos\ permite\ consultar\ el\ mec\u00E1nico\ que\ realiz\u00F3\ la\ reparaci\u00F3n.
+comment4.params=
+comment4.target=double\ getCoste()
+comment4.text=Nos\ indica\ el\ coste\ total\ de\ la\ reparaci\u00F3n.
+comment5.params=
+comment5.target=java.time.LocalDateTime\ getFecha()
+comment5.text=Nos\ devuelve\ la\ fecha\ en\ la\ que\ se\ realiz\u00F3\ la\ reparaci\u00F3n.
+comment6.params=
+comment6.target=java.lang.String\ toString()
+comment6.text=\r\n\ Devuelve\ una\ descripci\u00F3n\ textual\ de\ la\ reparaci\u00F3n\ realizada,\r\n\ incluyendo\ el\ nombre\ del\ mec\u00E1nico,\ el\ coste\ y\ la\ fecha.\r\n\ \r\n\ Si\ el\ elemento\ reparado\ es\ un\ veh\u00EDculo,\ se\ muestra\ su\ ID.\r\n\ Si\ es\ una\ base,\ se\ muestra\ su\ nombre.\r\n
+numComments=7

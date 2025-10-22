@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Bicicleta
+comment0.text=\r\n\ Clase\ que\ representa\ una\ bicicleta\ el\u00E9ctrica\ del\ sistema\ de\ movilidad.\r\n\ \r\n\ Hereda\ de\ {@code\ Vehiculo}\ y\ se\ encuentra\ asociada\ a\ una\ base\ de\ estacionamiento.\r\n\ Su\ consumo\ de\ bater\u00EDa\ es\ del\ 1.0%\ por\ minuto\ de\ uso.\r\n\ \r\n\ Las\ bicicletas\ deben\ iniciar\ y\ finalizar\ los\ viajes\ en\ una\ base\ v\u00E1lida.\r\n\ \r\n\ Implementa\ Localizable,\ Mantenible\ y\ Reservable\ por\ herencia.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=id\ bateria\ localizacion\ baseActual
+comment1.target=Bicicleta(java.lang.String,\ double,\ Coordenada,\ Base)
+comment1.text=\r\n\ Crea\ una\ nueva\ bicicleta\ el\u00E9ctrica.\r\n\ \r\n\ @param\ id\ Identificador\ \u00FAnico\ de\ la\ bicicleta.\r\n\ @param\ bateria\ Nivel\ inicial\ de\ bater\u00EDa.\r\n\ @param\ localizacion\ Coordenada\ de\ la\ bicicleta.\r\n\ @param\ baseActual\ Base\ en\ la\ que\ est\u00E1\ aparcada\ inicialmente.\r\n
+comment2.params=
+comment2.target=Base\ getBaseActual()
+comment2.text=Devuelve\ la\ base\ actual\ donde\ se\ encuentra\ la\ bicicleta.
+comment3.params=baseActual
+comment3.target=void\ setBaseActual(Base)
+comment3.text=Asigna\ una\ nueva\ base\ a\ la\ bicicleta.
+comment4.params=
+comment4.target=double\ getConsumo()
+comment4.text=Devuelve\ el\ consumo\ energ\u00E9tico\ por\ minuto\ de\ uso.
+comment5.params=
+comment5.target=java.lang.String\ toString()
+comment5.text=\r\n\ Devuelve\ una\ representaci\u00F3n\ textual\ de\ la\ bicicleta,\r\n\ incluyendo\ su\ base\ de\ estacionamiento.\r\n
+numComments=6

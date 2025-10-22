@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=ControladorTarificador
+comment0.text=\r\n\ Controlador\ que\ gestiona\ la\ aplicaci\u00F3n\ de\ tarifas\ y\ descuentos\ del\ sistema.\r\n\ \r\n\ Define\ las\ tarifas\ base\ por\ tipo\ de\ veh\u00EDculo\ y\ los\ descuentos\ aplicables\ \r\n\ a\ usuarios\ premium.\ Esta\ l\u00F3gica\ se\ utiliza\ al\ finalizar\ un\ viaje\ para\ \r\n\ calcular\ el\ coste\ total\ seg\u00FAn\ la\ duraci\u00F3n\ y\ el\ tipo\ de\ veh\u00EDculo\ usado.\r\n\ \r\n\ Accede\ al\ sistema\ principal\ para\ obtener\ el\ descuento\ configurado\ por\ el\ administrador.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=sistema
+comment1.target=ControladorTarificador(Movilidad)
+comment1.text=\r\n\ Constructor\ del\ controlador\ de\ tarifas.\r\n\ \r\n\ @param\ sistema\ Sistema\ principal\ que\ contiene\ los\ datos\ del\ administrador.\r\n
+comment2.params=tipo
+comment2.target=double\ obtenerTarifa(java.lang.Class)
+comment2.text=\r\n\ Nos\ permite\ obtener\ la\ tarifa\ base\ por\ minuto\ para\ un\ tipo\ concreto\ de\ veh\u00EDculo.\r\n\ \r\n\ @param\ tipo\ Clase\ del\ veh\u00EDculo\ (por\ ejemplo,\ Bicicleta.class,\ MotoGrande.class...).\r\n\ @return\ Tarifa\ base\ en\ euros\ por\ minuto\ para\ ese\ tipo.\r\n
+comment3.params=tipo
+comment3.target=double\ obtenerDescuentoPremium(java.lang.Class)
+comment3.text=\r\n\ Nos\ permite\ obtener\ el\ porcentaje\ de\ descuento\ que\ se\ aplica\r\n\ a\ los\ usuarios\ premium\ seg\u00FAn\ el\ tipo\ de\ veh\u00EDculo.\r\n\ \r\n\ El\ descuento\ lo\ define\ el\ administrador\ del\ sistema.\r\n\ \r\n\ @param\ tipo\ Clase\ del\ veh\u00EDculo\ para\ el\ que\ se\ consulta\ el\ descuento.\r\n\ @return\ Porcentaje\ de\ descuento\ (entre\ 0\ y\ 100).\r\n
+comment4.params=usuario\ tipo\ minutos
+comment4.target=double\ calcularCoste(Usuario,\ java.lang.Class,\ int)
+comment4.text=\r\n\ Calcula\ el\ coste\ total\ de\ un\ viaje\ seg\u00FAn\ el\ usuario,\ el\ tipo\ de\ veh\u00EDculo\ \r\n\ y\ la\ duraci\u00F3n\ del\ viaje\ en\ minutos.\r\n\ \r\n\ Si\ el\ usuario\ es\ premium,\ se\ aplica\ el\ descuento\ correspondiente.\r\n\ \r\n\ @param\ usuario\ Usuario\ que\ ha\ realizado\ el\ viaje.\r\n\ @param\ tipo\ Tipo\ de\ veh\u00EDculo\ utilizado\ (clase\ concreta).\r\n\ @param\ minutos\ Duraci\u00F3n\ del\ viaje\ en\ minutos.\r\n\ @return\ Coste\ total\ del\ viaje\ en\ euros.\r\n
+numComments=5

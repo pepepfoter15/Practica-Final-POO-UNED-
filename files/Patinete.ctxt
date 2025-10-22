@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Patinete
+comment0.text=\r\n\ Clase\ que\ representa\ un\ patinete\ el\u00E9ctrico\ del\ sistema\ de\ movilidad.\r\n\ \r\n\ Hereda\ de\ {@code\ Vehiculo}\ y\ est\u00E1\ asociado\ a\ una\ base\ de\ aparcamiento.\r\n\ Su\ consumo\ de\ bater\u00EDa\ es\ del\ 0.5%\ por\ minuto\ de\ uso.\r\n\ \r\n\ Los\ patinetes\ deben\ iniciar\ y\ finalizar\ los\ viajes\ en\ bases\ v\u00E1lidas.\r\n\ \r\n\ Implementa\ Localizable,\ Mantenible\ y\ Reservable\ por\ herencia.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=id\ bateria\ localizacion\ baseActual
+comment1.target=Patinete(java.lang.String,\ double,\ Coordenada,\ Base)
+comment1.text=\r\n\ Crea\ un\ nuevo\ patinete\ el\u00E9ctrico.\r\n\ \r\n\ @param\ id\ Identificador\ \u00FAnico\ del\ patinete.\r\n\ @param\ bateria\ Nivel\ de\ bater\u00EDa\ inicial.\r\n\ @param\ localizacion\ Ubicaci\u00F3n\ inicial\ del\ patinete.\r\n\ @param\ baseActual\ Base\ en\ la\ que\ se\ encuentra\ aparcado.\r\n
+comment2.params=
+comment2.target=Base\ getBaseActual()
+comment2.text=Devuelve\ la\ base\ actual\ del\ patinete.
+comment3.params=baseActual
+comment3.target=void\ setBaseActual(Base)
+comment3.text=Asigna\ una\ nueva\ base\ al\ patinete.
+comment4.params=
+comment4.target=double\ getConsumo()
+comment4.text=Devuelve\ el\ consumo\ energ\u00E9tico\ del\ patinete\ por\ minuto\ de\ uso.
+comment5.params=
+comment5.target=java.lang.String\ toString()
+comment5.text=\r\n\ Devuelve\ una\ representaci\u00F3n\ textual\ del\ patinete,\r\n\ incluyendo\ su\ base\ de\ aparcamiento\ actual.\r\n
+numComments=6

@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Trabajador
+comment0.text=\r\n\ Clase\ abstracta\ que\ representa\ a\ un\ trabajador\ del\ sistema\ de\ movilidad.\r\n\ \r\n\ Hereda\ de\ {@code\ Persona}\ y\ a\u00F1ade\ una\ lista\ de\ veh\u00EDculos\ asignados,\ que\ el\ trabajador\r\n\ puede\ gestionar\ seg\u00FAn\ su\ rol\ (mec\u00E1nico,\ mantenimiento\ o\ administrador).\r\n\ \r\n\ Esta\ clase\ debe\ ser\ extendida\ por\ {@code\ Mecanico},\ {@code\ Mantenimiento}\ o\ {@code\ Administrador}.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=nombre\ dni\ correo\ telefono
+comment1.target=Trabajador(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment1.text=\r\n\ Crea\ un\ nuevo\ trabajador\ con\ sus\ datos\ personales.\r\n\ \r\n\ @param\ nombre\ Nombre\ del\ trabajador.\r\n\ @param\ dni\ DNI\ del\ trabajador.\r\n\ @param\ correo\ Correo\ electr\u00F3nico.\r\n\ @param\ telefono\ N\u00FAmero\ de\ tel\u00E9fono.\r\n
+comment2.params=
+comment2.target=java.util.ArrayList\ getVehiculosAsignados()
+comment2.text=\r\n\ Devuelve\ la\ lista\ de\ veh\u00EDculos\ actualmente\ asignados\ al\ trabajador.\r\n\ \r\n\ @return\ lista\ de\ veh\u00EDculos.\r\n
+comment3.params=vehiculo
+comment3.target=void\ asignarVehiculo(Vehiculo)
+comment3.text=\r\n\ Asigna\ un\ nuevo\ veh\u00EDculo\ al\ trabajador\ para\ su\ gesti\u00F3n.\r\n\ \r\n\ @param\ vehiculo\ Veh\u00EDculo\ que\ se\ desea\ asignar.\r\n
+comment4.params=vehiculo
+comment4.target=void\ desasignarVehiculo(Vehiculo)
+comment4.text=\r\n\ Elimina\ un\ veh\u00EDculo\ de\ la\ lista\ asignada\ al\ trabajador.\r\n\ \r\n\ @param\ vehiculo\ Veh\u00EDculo\ que\ se\ desea\ desasignar.\r\n
+comment5.params=
+comment5.target=java.lang.String\ toString()
+comment5.text=\r\n\ Devuelve\ una\ representaci\u00F3n\ textual\ del\ trabajador,\r\n\ incluyendo\ sus\ datos\ personales\ y\ n\u00FAmero\ de\ veh\u00EDculos\ asignados.\r\n\ \r\n\ @return\ descripci\u00F3n\ del\ trabajador.\r\n
+numComments=6

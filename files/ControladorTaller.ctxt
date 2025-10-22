@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=ControladorTaller
+comment0.text=\r\n\ Controlador\ responsable\ de\ gestionar\ las\ reparaciones\ del\ sistema\ de\ movilidad.\r\n\ \r\n\ Permite\ registrar\ reparaciones\ de\ veh\u00EDculos\ y\ bases,\ indicando\ el\ mec\u00E1nico\ que\ la\ realiza\ \r\n\ y\ el\ coste.\ Tambi\u00E9n\ actualiza\ autom\u00E1ticamente\ el\ estado\ del\ objeto\ reparado\ y\ ofrece\r\n\ acceso\ al\ historial\ completo\ de\ reparaciones.\r\n\ \r\n\ Este\ controlador\ debe\ ser\ utilizado\ por\ el\ administrador.\r\n\ \r\n\ @author\ Jose\ Carlos\ Rodr\u00EDguez\ Ca\u00F1as\r\n\ @version\ 1.0\r\n
+comment1.params=sistema
+comment1.target=ControladorTaller(Movilidad)
+comment1.text=\r\n\ Constructor\ del\ controlador\ del\ taller.\r\n\ \r\n\ @param\ sistema\ Sistema\ principal\ de\ movilidad\ que\ contiene\ toda\ la\ informaci\u00F3n.\r\n
+comment2.params=vehiculo\ mecanico\ coste
+comment2.target=void\ registrarReparacionVehiculo(Vehiculo,\ Mecanico,\ double)
+comment2.text=\ \r\n\ Nos\ permite\ registrar\ una\ reparaci\u00F3n\ realizada\ sobre\ un\ veh\u00EDculo.\r\n\ Se\ asigna\ a\ un\ mec\u00E1nico,\ se\ indica\ el\ coste\ y\ se\ marca\ el\ veh\u00EDculo\ como\ reparado.\r\n\ \r\n\ @param\ vehiculo\ Veh\u00EDculo\ que\ ha\ sido\ reparado.\r\n\ @param\ mecanico\ Mec\u00E1nico\ encargado\ de\ la\ reparaci\u00F3n.\r\n\ @param\ coste\ Coste\ total\ de\ la\ intervenci\u00F3n.\r\n
+comment3.params=base\ mecanico\ coste
+comment3.target=void\ registrarReparacionBase(Base,\ Mecanico,\ double)
+comment3.text=\r\n\ Nos\ permite\ registrar\ una\ reparaci\u00F3n\ sobre\ una\ base\ averiada.\r\n\ Se\ asigna\ a\ un\ mec\u00E1nico,\ se\ indica\ el\ coste\ y\ se\ actualiza\ su\ estado\ a\ operativo.\r\n\ \r\n\ @param\ base\ Base\ que\ ha\ sido\ reparada.\r\n\ @param\ mecanico\ Mec\u00E1nico\ responsable\ de\ la\ intervenci\u00F3n.\r\n\ @param\ coste\ Coste\ total\ de\ la\ reparaci\u00F3n.\r\n
+comment4.params=
+comment4.target=java.util.ArrayList\ getReparaciones()
+comment4.text=\r\n\ Nos\ permite\ consultar\ el\ historial\ de\ todas\ las\ reparaciones\ realizadas.\r\n\ Incluye\ reparaciones\ de\ veh\u00EDculos\ y\ bases,\ con\ coste\ y\ fecha.\r\n\ \r\n\ @return\ Lista\ con\ todas\ las\ reparaciones\ registradas\ en\ el\ sistema.\r\n
+numComments=5
